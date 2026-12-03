@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "build_id": "2454ab75d69a53853b4f25f0",
+  "build_id": "d069b5050bf95f4430be6cbc",
   "product": "MarketBriefing",
   "source": "Kiwoom OpenAPI+",
   "units": {
@@ -18,10 +18,10 @@
       "unique_stocks": 527
     },
     "intraday": {
-      "run_id": "20261202T125847-797f3485",
-      "basis_date": "20261202",
-      "finished_at": "2026-12-02T12:58:47+09:00",
-      "display_basis": "2026-12-02 12:58:31",
+      "run_id": "20261203T130418-155435b1",
+      "basis_date": "20261203",
+      "finished_at": "2026-12-03T13:04:18+09:00",
+      "display_basis": "2026-12-03 12:15:58",
       "registered_stocks": 531,
       "unique_stocks": 527
     },
@@ -35,26 +35,26 @@
     }
   },
   "files": {
-    "html/index.html": "3c66e897af052acca5931bcc3b7ed2e6ccf2d1437c6d4abcdfb462197635c0af",
-    "html/intraday/intraday.html": "eb0676f8215448b3204444191ab597b4da749cd5030a165850ae4f21b4532036",
-    "html/overview.html": "b8d4d5ab02f6bedfe56a24731b9460acc4aa0332f1599e1f3458d5306ea475ab",
-    "html/postclose/postclose.html": "ef0e642309dd8b30e78c1ff02660c2e246460ceab3c95551243791d95a81e588",
-    "html/postclose/postclose_overview.html": "18abbb21edfe3f78c07d717ea1beed427b97cfd6fc484ff897f97e99454f91fe",
-    "html/preopen/preopen.html": "7dead7eb2e897437439a87c22a10079c68e6d5cc2704880b4516149531e82fe9",
-    "html/preopen/preopen_overview.html": "6adbaa335485e3c8560be5e89d2c78deacb4ba13d50996b98000c3ae9a58138a",
-    "html/share/index.html": "bfc7de5110d0ade222a7aa1d77310a7af0641ad35175ecc06bd009341df1d55d",
-    "html/share/intraday/01_핵심요약.html": "0adec362b999ca98e97d5bcb9376cc2e03ef5a0abf65a010383bf9bafa748d64",
-    "html/share/intraday/02_테마흐름.html": "6a5bd80d8667462e8f48754d51a7f37befb7f8bd8a75314fb2008e86fe27261d",
-    "html/share/intraday/03_주요종목.html": "f351748cde9eaabd6f9547d7caebd9b740234c2046979450401c037a2e3bcba2",
-    "html/share/intraday/04_금액수급.html": "f19bb651436ec58bbeedaa7ebd3732ffdb93ac469c7f1522b93fde0adf57b948",
-    "html/share/postclose/01_핵심요약.html": "522ab3c4abd126fa969e466bee3447a39798ead6cdf372ffef99550665311bfa",
-    "html/share/postclose/02_테마흐름.html": "2ddad41ecdefb0347e1fdac43cc4f952c5c196c14613c9c596444ddea6cf24f3",
-    "html/share/postclose/03_주요종목.html": "d90df0f05deff9ed3d91bce1d91df1af142870f8a65279ad4bd0c1e13c52529e",
-    "html/share/postclose/04_금액수급.html": "31d55f1c6bde3b750fd6ec99a8d6ce9add2c2b273dc76df721cc5f7a3b484f05",
-    "html/share/preopen/01_핵심요약.html": "375baba116d0a65365926eab3f2b1f49f4fca5075a8c168466fad76e7a364c83",
-    "html/share/preopen/02_테마흐름.html": "ef58f1540bd839b9b02e893fc85085a54b4fec74200fbbb1a40d72d6dbb8d5d6",
-    "html/share/preopen/03_주요종목.html": "8d2793d9ac0e04a00683f3c3ececc68b747b1aafbb90a17f6cf032af16530a13",
-    "html/share/preopen/04_금액수급.html": "36e631a38aa5cdf6dfab23966e03f16eec0a4ef87e23f2d6ee284606513cd415",
-    "index.html": "407f20d968fea284c5f5430248546b9825f1d59513fc73475ac58c7188c0ddfa"
+    "html/index.html": "d02cf88707c736727cd9bbdf26fe9f55d002a9a19354f0dea01b400105ff1387",
+    "html/intraday/intraday.html": "a8bc472f17fe8de0b3de137182157dd7ad10b4c38071b2f62429333664c33b5f",
+    "html/overview.html": "dc20831971a8b680df66b68dd6334631b806609cac5a1ef8eaadfa43482025bd",
+    "html/postclose/postclose.html": "fdf704d32d7901cb45c6d703bbe42773617ec921559f6487cbadaccd64a0fb1b",
+    "html/postclose/postclose_overview.html": "9600613daa55c5b621bb88c33c34893cc381c8f564eccdb1265b085adef5f27f",
+    "html/preopen/preopen.html": "eab385798000e373074b393c5834026871e6f4064e595d10a86a138c3f9224e1",
+    "html/preopen/preopen_overview.html": "ead9e4d72927fa55c357e6cc93c1a18fd15e5d1548ca3096c6859a55658a87c4",
+    "html/share/index.html": "85bbc5145395dbf0a5cf4f4ca7dcb45cdad4e92e79c183057f563359508ed5b4",
+    "html/share/intraday/01_핵심요약.html": "ef91434903735471b2396a029204f7dc343a546c3eed44af0ad5a5ce9e54ed01",
+    "html/share/intraday/02_테마흐름.html": "bce35caa5b20fad8d13f821ad734ccc634386b4294a5f69f235e37d3742a20af",
+    "html/share/intraday/03_주요종목.html": "6e037c3881d909a62dfcfe2861e578939625e183020d1e1c7faf31c39e55ec25",
+    "html/share/intraday/04_금액수급.html": "48acd10a8b93423694063efc2d2556eca509b2747a3e489ffd855c8c4eb8b56c",
+    "html/share/postclose/01_핵심요약.html": "c9d817a7e1fe0643974ded923e6688bb552e948b23f78c28e4ef5f8f0adcf28d",
+    "html/share/postclose/02_테마흐름.html": "88bf19942ad72b99286d7f488af9f4f49fa0fad7e72138950bdf5ab3e5f0986e",
+    "html/share/postclose/03_주요종목.html": "9996ec3d940cbb4d3bdf13fff7fda8d2d695f41af7a7d2e44c3bacb27bd380e8",
+    "html/share/postclose/04_금액수급.html": "306292ce44558ee3b6777f5ad21fd81527d20a8682a822b40e99826000f76218",
+    "html/share/preopen/01_핵심요약.html": "aefc50de0da24cab12dc31534464c9ad1b33feff204744a5852a1f23a2fe4064",
+    "html/share/preopen/02_테마흐름.html": "bb62642bad9f4e8b2f71e9ea3e07bc6a36fd4337ff036decdd8174bf67d103b4",
+    "html/share/preopen/03_주요종목.html": "bf6dae4ecfea492cfe382356c03b4a65be2f4a419b2675990ffc8a858e3e56b1",
+    "html/share/preopen/04_금액수급.html": "6dab4fbfc27c5829b10ae9e86434308fa7b0ceb99a88ea47270fd19c3e6e73d9",
+    "index.html": "eba186e2f2aef5786c55223d0639fa5978562196a8dac92e7daede959385fda4"
   }
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "build_id": "75f205291bb3d6862ef52d1a",
+  "build_id": "df138b21117d138461d57eb1",
   "product": "MarketBriefing",
   "source": "Kiwoom OpenAPI+",
   "units": {
@@ -34,10 +34,10 @@
       ]
     },
     "postclose": {
-      "run_id": "20261223T170813-f548ea30",
-      "basis_date": "20261223",
-      "finished_at": "2026-12-23T17:08:13+09:00",
-      "display_basis": "2026-12-23",
+      "run_id": "20261224T172821-a1347339",
+      "basis_date": "20261224",
+      "finished_at": "2026-12-24T17:28:21+09:00",
+      "display_basis": "2026-12-24",
       "registered_stocks": 531,
       "unique_stocks": 525,
       "share_pages": [
@@ -48,21 +48,21 @@
   },
   "files": {
     "html/attendance-fonts.css": "0e4d95aaab20dabbe86591cfe0334a385a73389f852c6cb5407b5a8d02ad22f9",
-    "html/index.html": "2a86fc05f8d6ffc2bab326239b093eb40327348bb3a0ce2106dd0d59983a7724",
-    "html/intraday/intraday.html": "e6a2529ea358ea62dc030a02d96e6fa630013cee1f330809be150df84913bcfb",
-    "html/intraday/intraday_overview.html": "7a5c169026aa9bdbcb41f2e399871ce81adf1a5b2d115144905e23adc5415334",
-    "html/overview.html": "0b7a3de3f2fc36a7a2716e4128cd114321fd5463340f82fdab17211629bc2c79",
-    "html/postclose/postclose.html": "1ad46deb59fcf94619e64db4974339bd35c7a16567430875e2790e96def18fb9",
-    "html/postclose/postclose_overview.html": "a68d0cdc5ecc0c9d318b4439135ea3aaa99e6cf19132ef0ae41ec70eafc18892",
-    "html/preopen/preopen.html": "926b944104cd05a51a19cb47c0c89133a1718628473ae36024713ee10dced8a6",
-    "html/preopen/preopen_overview.html": "d17e217346881839de8a61045f95e41633f23bdd573ae00b3f3a6f539d9fd5d5",
-    "html/share/index.html": "f4069979e49c7acb6efb18cbb222a4aa60ac74c779acf68b794f81ccbcb15a4a",
-    "html/share/intraday/1_테마.html": "d0f7e4361b153f10ec3f4c549021419c54e3c6c30f368d198eea7d661cf72e1a",
-    "html/share/intraday/2_종목.html": "845284a02125898516bb9ae6e1d90b388f881b86ab6e099e317a6be0e22f8b24",
-    "html/share/postclose/1_테마.html": "8b6cca5a6cc7f724b0de873e6a4185706b37972bea4a2ba97033e201a87556ff",
-    "html/share/postclose/2_종목.html": "1c5467640a749bce09d7bc40d030fe3a53468af748fe7a075e073f38b5fa1355",
-    "html/share/preopen/1_테마.html": "bc680e03f449db9c4484d88a660879cb9269d91dbbc608a04d42f808f7472bfc",
-    "html/share/preopen/2_종목.html": "885762b43cab0bbc08e03af26fd40ee35cfcbe380efc9a4d4568c9355c421850",
-    "index.html": "acdca98c9393558813f22e4c17a0cf0d33a122f44100a3d82e6eedd19e65d201"
+    "html/index.html": "2cb802945946b49b239790bcdb53641d1961e34358801cdc461dc0613117be11",
+    "html/intraday/intraday.html": "f341c20b7cd7d8856d232d16cd2303af889fe8c9e22975de2bccef9ada7a8a4e",
+    "html/intraday/intraday_overview.html": "b398d2dfa3e0068220c86335936d4713212c4d374d4d7b70ee85eeb54a67e38f",
+    "html/overview.html": "f62b66da1388719d91fe855cee5ec42c4c087c4d0c052c03f9119aabea5da9a3",
+    "html/postclose/postclose.html": "a5356540c48f7285f792afe9abcf28b7c90b3e544a199b2033dedc12235e80e5",
+    "html/postclose/postclose_overview.html": "033570a693de1d257eac176a2122f1f4e5ab5c36e233557a4a7df29f9253aab6",
+    "html/preopen/preopen.html": "2cd65e9a56fda8eccd2c554a933a4993ab3f7a471ca8328d003a4a5eab415002",
+    "html/preopen/preopen_overview.html": "3ee57d7afc746c3a5e4c887d4bb16d9483be9d371f408f467311a0a32b0ea239",
+    "html/share/index.html": "295a9dee72e0047116e9175b699e552a4682024d907cd0dc9715e5aba4bfe26e",
+    "html/share/intraday/1_테마.html": "d26a3d90af1b28c9127b36bcb353ec14af9e724b0ab3b63b6e8f30d1d31cf128",
+    "html/share/intraday/2_종목.html": "ea9a33b21d2ffa30259be910fd7a365782f02fcc90ec9e7556cb02c65a4c423b",
+    "html/share/postclose/1_테마.html": "4afadc9715bfdff20ffb3608bcf28f56117c0491d841fccd35a76750696b6ba5",
+    "html/share/postclose/2_종목.html": "0101803ca601718c72a8d1a37c270aeb6ac97aad0607ae589496d7b8f9b0aee1",
+    "html/share/preopen/1_테마.html": "352f7de0f2bd1a404b5aedfa5ed309000b8434b070827911850f2de394240722",
+    "html/share/preopen/2_종목.html": "68bd5f5948b34c68ab979bfbf4acaa0bc8c36187196328e55e0a7500d2e3ed7a",
+    "index.html": "19467fad66a5cc6848f885cbaad861900bd5498548a968e6b66787c909f49ca1"
   }
 }
